@@ -1,0 +1,1 @@
+export class Emitter{constructor(){this.events={}}emit(t,...e){const s=this.events[t]||[];for(let t=0,n=s.length;t<n;t++)s[t]?.(...e)}on(t,e){return this.events[t]?this.events[t].push(e):this.events[t]=[e],()=>{this.events[t]=this.events[t]?.filter((t=>e!==t))}}off(t,e){this.events[t]=this.events[t]?.filter((t=>e!==t))}destroy(){this.events={}}}

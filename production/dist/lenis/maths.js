@@ -1,0 +1,1 @@
+export function clamp(t,r,e){return Math.max(t,Math.min(r,e))}export function truncate(t,r=0){return Number.parseFloat(t.toFixed(r))}export function lerp(t,r,e){return(1-e)*t+e*r}export function damp(t,r,e,n){return lerp(t,r,1-Math.exp(-e*n))}export function modulo(t,r){return(t%r+r)%r}

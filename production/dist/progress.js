@@ -1,0 +1,1 @@
+export function clamp01(t){return Math.min(1,Math.max(0,t))}export function progressAt(t,r,a){return a>0?clamp01((t-r)/a):0}export function scrollAt(t,r,a){return r+clamp01(t)*Math.max(0,a)}export function primaryDelta(t,r){return Math.abs(t)>Math.abs(r)?t:r}
