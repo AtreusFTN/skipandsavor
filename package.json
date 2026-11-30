@@ -1,0 +1,15 @@
+{
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "node dev.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite-plugin-javascript-obfuscator": "^3.1.0"
+  },
+  "private": true,
+  "name": "skipandsavor",
+  "dependencies": {
+    "gsap": "3.15.0"
+  }
+}
