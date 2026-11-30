@@ -1,12 +1,10 @@
 {
   "scripts": {
-    "build": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.json && node prepare-production.mjs",
     "dev": "node dev.mjs"
   },
   "devDependencies": {
-    "javascript-obfuscator": "^5.11.0",
-    "typescript": "5.9.3",
-    "vite-plugin-javascript-obfuscator": "^3.1.0"
+    "typescript": "5.9.3"
   },
   "private": true,
   "name": "skipandsavor",
